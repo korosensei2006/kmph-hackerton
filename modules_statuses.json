@@ -1,0 +1,9 @@
+{
+    "Account": true,
+    "Level": true,
+    "Attempt": true,
+    "Judge": true,
+    "Badge": true,
+    "Lecturer": true,
+    "Report": true
+}

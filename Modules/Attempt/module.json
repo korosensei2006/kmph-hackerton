@@ -1,0 +1,11 @@
+{
+    "name": "Attempt",
+    "alias": "attempt",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Attempt\\Providers\\AttemptServiceProvider"
+    ],
+    "files": []
+}

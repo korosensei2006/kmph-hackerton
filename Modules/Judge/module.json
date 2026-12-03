@@ -1,0 +1,11 @@
+{
+    "name": "Judge",
+    "alias": "judge",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Judge\\Providers\\JudgeServiceProvider"
+    ],
+    "files": []
+}
